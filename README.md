@@ -1,23 +1,48 @@
-<h1 align="center">Hi 👋, I'm Prakhar Ankit Jha</h1>
-<h3 align="center">A passionate frontend developer from India.</h3>
+<!--
+  PROFILE README TEMPLATE
+  1. Create a public repository named EXACTLY your GitHub username (e.g. github.com/OCTOCAT/OCTOCAT).
+  2. Replace ALL-CAPS placeholders below (YOUR_USERNAME, YOUR_NAME, etc.).
+  3. Widths 370 / 490 keep the ASCII portrait and 3D wordmark at the exact same visual height.
+-->
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=prakharankitjha87-oss&label=Profile%20views&color=0e75b6&style=flat" alt="prakharankitjha87-oss" /> </p>
+<!-- hero: monochrome ASCII portrait (types in) beside the extruded 3d ascii
+     wordmark (wipes in left-to-right, then rocks on its vertical axis).
+     widths are picked so both panels land at the same height.
+     portrait: python scripts/prep_photo.py <photo> && python scripts/make_ascii_svg.py
+     wordmark: python scripts/make_wordmark_svg.py --mode rock -->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=prakharankitjha87-oss" alt="prakharankitjha87-oss" /></a> </p>
+<h3><code>YOUR_USERNAME@github ~ $ whoami</code></h3>
 
-- 🌱 I’m currently learning **Rust,Web Dev**
+<table>
+<tr>
+<td valign="top"><img src="./avi-ascii.svg" width="370" alt="YOUR_NAME — ASCII portrait" /></td>
+<td valign="top"><img src="./wordmark.svg" width="490" alt="YOUR_NAME — 3D ASCII wordmark" /></td>
+</tr>
+</table>
 
-- 📫 How to reach me **prakharankitjha87@gmail.com**
+<br>
+<br>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<!-- animated contribution graph: real data, boxes reveal cell by cell
+     (regenerated daily by .github/workflows/update-profile-art.yml) -->
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nativescript.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/nativescript.svg" alt="nativescript" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<h3><code>YOUR_USERNAME@github ~ $ ./contributions.sh</code></h3>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=prakharankitjha87-oss&show_icons=true&locale=en&layout=compact" alt="prakharankitjha87-oss" /></p>
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph — auto-refreshed daily" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=prakharankitjha87-oss&show_icons=true&locale=en" alt="prakharankitjha87-oss" /></p>
+<br>
+<br>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prakharankitjha87-oss&" alt="prakharankitjha87-oss" /></p>
+<h3><code>YOUR_USERNAME@github ~ $ ./links.sh</code></h3>
+
+<p><b>Your Role · Specialization · Passion</b></p>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-YOURSITE.com-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://YOURSITE.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN_HANDLE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
+[![X](https://img.shields.io/badge/X-YOUR_X_HANDLE-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_X_HANDLE)
+[![Instagram](https://img.shields.io/badge/Instagram-YOUR_INSTAGRAM_HANDLE-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM_HANDLE)
+
+<br>
+
+</div>
