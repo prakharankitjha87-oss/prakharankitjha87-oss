@@ -1,0 +1,5 @@
+pillow
+numpy
+opencv-python
+rembg==2.0.67
+onnxruntime
